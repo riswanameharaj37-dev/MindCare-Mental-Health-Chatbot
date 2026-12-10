@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindCare AI</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="chat-app">
+    <header class="chat-header">
+      <div class="avatar" aria-hidden="true">🌸</div>
+      <div class="title">
+        <h1>MindCare AI</h1>
+        <p>Your wellness support chatbot</p>
+      </div>
+      <button id="clear-btn" type="button">Clear Chat</button>
+    </header>
+
+    <section id="chat-box" class="chat-box" aria-live="polite"></section>
+
+    <form id="chat-form" class="chat-form">
+      <input id="user-input" type="text" placeholder="Share how you feel..."
+             maxlength="2000" autocomplete="off" aria-label="Your message">
+      <button id="send-btn" type="submit">Send</button>
+    </form>
+
+    <footer>
+      MindCare is an AI, not a replacement for professional mental health care.
+      Messages are sent to Google Gemini, so don't share private details.<br>
+      Urgent help (India): Tele-MANAS <strong>14416</strong> · Emergency <strong>112</strong>
+    </footer>
+  </main>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
